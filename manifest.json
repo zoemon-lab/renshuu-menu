@@ -1,0 +1,27 @@
+{
+  "name": "レンシュウメニュー｜部活の練習メニュー時間割",
+  "short_name": "レンシュウメニュー",
+  "description": "メニュー：名前・競技・開始時刻・終わりたい時刻（下校）・場所。項目：名前・分・種類（アップ／技術／戦術／体力／ゲーム／ダウン／休憩）・場所・人数の分け方・ポイント。開始時刻は自動、終わりの時刻をこえると赤。引き出し：競技をえらぶと定番の項目",
+  "id": "/renshuu-menu/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#16a34a",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
